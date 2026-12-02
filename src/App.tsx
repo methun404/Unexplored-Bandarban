@@ -531,10 +531,10 @@ export default function App() {
               </div>
             )}
 
-            {/* Iconic Expeditions Horizontal Spotlight (440px WebP Thumbs) */}
+            {/* Iconic Expeditions Spotlight (Aligned with page margins; 6-col grid on desktop) */}
             {isDefaultExplore && (
-              <section className="space-y-2">
-                <div className="flex items-center justify-between px-0.5">
+              <section className="space-y-2.5">
+                <div className="flex items-center justify-between">
                   <h3 className="font-display text-sm font-bold text-[#0b2e22] sm:text-base">
                     Iconic Expeditions
                   </h3>
@@ -546,13 +546,13 @@ export default function App() {
                     7 Upazilas →
                   </button>
                 </div>
-                <div className="no-scrollbar -mx-3.5 flex snap-x snap-mandatory gap-2.5 overflow-x-auto px-3.5 pb-1 sm:mx-0 sm:gap-3 sm:px-0">
+                <div className="no-scrollbar flex snap-x snap-mandatory gap-2.5 overflow-x-auto pb-1 sm:gap-3 lg:grid lg:grid-cols-6 lg:overflow-visible lg:pb-0">
                   {SPOTLIGHT_PLACES.map((p) => (
                     <button
                       key={p.id}
                       type="button"
                       onClick={() => setSelectedPlace(p)}
-                      className="group relative h-28 w-48 shrink-0 snap-start overflow-hidden rounded-2xl bg-[#dce6df] text-left shadow-xs ring-1 ring-[#0b2e22]/10 transition active:scale-[0.98] sm:h-36 sm:w-64"
+                      className="group relative h-28 w-44 shrink-0 snap-start overflow-hidden rounded-2xl bg-[#dce6df] text-left shadow-xs ring-1 ring-[#0b2e22]/10 transition active:scale-[0.98] sm:h-34 sm:w-56 lg:h-36 lg:w-full"
                     >
                       <img
                         src={`/images/thumbs/${p.id}.webp`}
@@ -579,7 +579,7 @@ export default function App() {
             )}
 
             {/* Results Counter */}
-            <div className="flex items-center justify-between px-0.5 text-xs text-[#4b675a]">
+            <div className="flex items-center justify-between text-xs text-[#4b675a]">
               <p>
                 Showing{' '}
                 <strong className="text-[#0b2e22]">{visiblePlaces.length}</strong> of{' '}
