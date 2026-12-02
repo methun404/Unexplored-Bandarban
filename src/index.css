@@ -1,0 +1,151 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    font-family: 'Plus Jakarta Sans', 'Hind Siliguri', system-ui, -apple-system, sans-serif;
+    --bg-mist: #f3f7f4;
+    --canopy-deep: #0b2e22;
+    --canopy-mid: #144533;
+    --fern: #1b6b4b;
+    --sun-amber: #d9822b;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Outfit', 'Hind Siliguri', system-ui, sans-serif;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+    background-color: #f3f7f4;
+  }
+
+  body {
+    overscroll-behavior-y: contain;
+    background-color: #f3f7f4;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.pb-safe {
+  padding-bottom: max(0.7rem, env(safe-area-inset-bottom));
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top);
+}
+
+/* Mobile scrolling performance: isolate card layout/paint & skip offscreen work */
+.card-perf {
+  content-visibility: auto;
+  contain-intrinsic-size: 300px;
+  contain: layout style paint;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(90deg, #dde7e0 25%, #edf3ef 50%, #dde7e0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.3s infinite;
+}
+
+/* Subtle topographic nature pattern overlay (use on dedicated overlay element, not with bg-gradient) */
+.topo-overlay {
+  background-image: url("data:image/svg+xml,%3Csvg width='120' height='120' viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 60c20-18 40-18 60 0s40 18 60 0M0 30c25-14 35-14 60 0s35 14 60 0M0 90c25-14 35-14 60 0s35 14 60 0' fill='none' stroke='%23ffffff' stroke-opacity='0.09' stroke-width='1.2'/%3E%3C/svg%3E");
+}
+
+/* Nature Splash Screen Animations (GPU-composited) */
+@keyframes kenBurnsSlow {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.09) translate3d(-1%, -1.5%, 0);
+  }
+}
+
+@keyframes mistDrift {
+  0%,
+  100% {
+    transform: translate3d(-4%, 0, 0) scale(1.04);
+    opacity: 0.35;
+  }
+  50% {
+    transform: translate3d(4%, -2%, 0) scale(1.08);
+    opacity: 0.6;
+  }
+}
+
+@keyframes sporeFloat {
+  0% {
+    transform: translate3d(0, 14px, 0) scale(0.75);
+    opacity: 0;
+  }
+  30% {
+    opacity: 0.85;
+  }
+  70% {
+    opacity: 0.65;
+  }
+  100% {
+    transform: translate3d(10px, -42px, 0) scale(1.1);
+    opacity: 0;
+  }
+}
+
+@keyframes splashRise {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 18px, 0) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+@keyframes splashBar {
+  0% {
+    transform: scaleX(0);
+  }
+  100% {
+    transform: scaleX(1);
+  }
+}
+
+.animate-ken-burns {
+  animation: kenBurnsSlow 4.5s ease-out forwards;
+}
+
+.animate-mist {
+  animation: mistDrift 5.5s ease-in-out infinite;
+}
+
+.animate-spore {
+  animation: sporeFloat 3.4s ease-in-out infinite;
+}
+
+.animate-splash-rise {
+  animation: splashRise 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-splash-bar {
+  transform-origin: left center;
+  animation: splashBar 1.75s cubic-bezier(0.25, 0.8, 0.25, 1) forwards;
+}

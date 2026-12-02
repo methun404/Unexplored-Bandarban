@@ -1,0 +1,2070 @@
+{
+  "destination": "Bandarban",
+  "country": "Bangladesh",
+  "totalPlaces": 107,
+  "originalCount": 79,
+  "addedCount": 28,
+  "places": [
+    {
+      "id": 1,
+      "name": "Tindu",
+      "bnName": "তিন্দু",
+      "category": "Village",
+      "area": "Thanchi",
+      "tagline": "Riverside stone village along the emerald Sangu",
+      "description": "A serene Marma settlement on the banks of the Sangu River framed by mist-covered hills and giant river boulders. Serves as the classic riverside overnight stop en route to Remakri and Nafakhum.",
+      "difficulty": "Moderate",
+      "bestSeason": "Oct – Mar",
+      "permitRequired": true,
+      "howToReach": "Bandarban Sadar → Thanchi Bazar (4 hrs) → Engine boat upstream along Sangu River (2 hrs).",
+      "highlights": [
+        "Sangu River",
+        "Stone Boulders",
+        "Riverside Homestays"
+      ],
+      "image": "/images/places/1.webp"
+    },
+    {
+      "id": 2,
+      "name": "Boro Pathor",
+      "bnName": "বড় পাথর",
+      "category": "River",
+      "area": "Thanchi",
+      "tagline": "Colossal monolithic boulders in roaring Sangu rapids",
+      "description": "Massive prehistoric-looking rock formations jutting out of the Sangu River between Tindu and Remakri. Navigating the swirling currents around these boulders on a narrow wooden boat is an unforgettable Thanchi highlight.",
+      "difficulty": "Moderate",
+      "bestSeason": "Sep – Mar",
+      "permitRequired": true,
+      "howToReach": "Engine boat upstream from Thanchi Ghat past Tindu (2.5 hrs).",
+      "highlights": [
+        "River Rapids",
+        "Giant Boulders",
+        "Boat Expedition"
+      ],
+      "image": "/images/places/2.webp"
+    },
+    {
+      "id": 3,
+      "name": "Remakri",
+      "bnName": "রেমাক্রি",
+      "category": "Village",
+      "area": "Thanchi",
+      "tagline": "Gateway settlement to Nafakhum & deep Thanchi trails",
+      "description": "A picturesque indigenous village perched above the rushing Remakri stream where it meets the Sangu River. Famous for wooden cottages, cascading stone steps, and warm tribal hospitality.",
+      "difficulty": "Moderate",
+      "bestSeason": "Oct – Mar",
+      "permitRequired": true,
+      "howToReach": "Thanchi Bazar → Engine boat via Tindu & Boro Pathor (3–3.5 hrs depending on water level).",
+      "highlights": [
+        "Remakri Khal",
+        "Tribal Cottages",
+        "Trekking Basecamp"
+      ],
+      "image": "/images/places/3.webp"
+    },
+    {
+      "id": 4,
+      "name": "Nafakhum",
+      "bnName": "নাফাখুম",
+      "category": "Waterfall",
+      "area": "Thanchi",
+      "tagline": "The thunderous \"Niagara of Bangladesh\"",
+      "description": "One of Bangladesh’s largest waterfalls by volume, where the Remakri canal plunges over a wide stepped limestone shelf into a deep emerald pool teeming with wild mountain fish.",
+      "difficulty": "Challenging",
+      "bestSeason": "Sep – Feb",
+      "permitRequired": true,
+      "howToReach": "Remakri Bazar → 2.5–3 hrs trek along the Remakri stream bed with multiple river crossings.",
+      "highlights": [
+        "High Volume Cascade",
+        "Emerald Plunge Pool",
+        "Stream Trek"
+      ],
+      "image": "/images/places/4.webp"
+    },
+    {
+      "id": 5,
+      "name": "Amiakhum",
+      "bnName": "আমিয়াখুম",
+      "category": "Waterfall",
+      "area": "Thanchi",
+      "tagline": "Remote horseshoe cascade called Heaven of Bengal",
+      "description": "Hidden deep near the Myanmar border in Thanchi, Amiakhum is widely hailed as Bangladesh’s most breathtaking waterfall—a tiered amphitheater of stone walls and crystal turquoise water.",
+      "difficulty": "Extreme",
+      "bestSeason": "Oct – Feb",
+      "permitRequired": true,
+      "howToReach": "Remakri → Padma Jhiri / Thuisapara (5–6 hrs steep trek) → Devta Pahar descent to Amiakhum.",
+      "highlights": [
+        "Horseshoe Canyon",
+        "Devta Pahar",
+        "Bamboo Rafting"
+      ],
+      "image": "/images/places/5.webp"
+    },
+    {
+      "id": 6,
+      "name": "Velakhum",
+      "bnName": "ভেলাখুম",
+      "category": "Waterfall",
+      "area": "Thanchi",
+      "tagline": "Emerald canyon gorge explored by bamboo raft",
+      "description": "Just upstream from Amiakhum lies Velakhum, a silent canyon pool wedged between towering moss-covered cliffs where trekkers glide on handmade bamboo rafts through icy spring water.",
+      "difficulty": "Extreme",
+      "bestSeason": "Oct – Feb",
+      "permitRequired": true,
+      "howToReach": "15–20 min upstream trek & bamboo raft crossing from Amiakhum.",
+      "highlights": [
+        "Bamboo Raft",
+        "Cliff Canyon",
+        "Crystal Water"
+      ],
+      "image": "/images/places/6.webp"
+    },
+    {
+      "id": 7,
+      "name": "Shatbhai Khum",
+      "bnName": "সাতভাই খুম",
+      "category": "Waterfall",
+      "area": "Thanchi",
+      "tagline": "Seven-tiered rock gorge beside Amiakhum",
+      "description": "Named after seven legendary rock walls flanking the rushing stream, Shatbhai Khum is a dramatic narrow canyon adjoining Amiakhum and Velakhum with crystal-clear rock pools.",
+      "difficulty": "Extreme",
+      "bestSeason": "Oct – Feb",
+      "permitRequired": true,
+      "howToReach": "Trek from Thuisapara via Amiakhum canyon trail (local guide mandatory).",
+      "highlights": [
+        "7 Rock Cliffs",
+        "Gorge Pool",
+        "Remote Wilderness"
+      ],
+      "image": "/images/places/7.webp"
+    },
+    {
+      "id": 8,
+      "name": "Boromowdok",
+      "bnName": "বড় মদক",
+      "category": "Mountain",
+      "area": "Thanchi",
+      "tagline": "Upper Sangu frontier region & rugged border range",
+      "description": "Remote upper Sangu territory stretching toward the Myanmar border, featuring dense bamboo forests, river bends, and access routes to Bangladesh’s loftiest peaks.",
+      "difficulty": "Extreme",
+      "bestSeason": "Nov – Feb",
+      "permitRequired": true,
+      "howToReach": "Thanchi → Remakri → Upper Sangu boat/trek route to Boro Modok camp.",
+      "highlights": [
+        "Upper Sangu",
+        "Border Frontier",
+        "Pristine Jungle"
+      ],
+      "image": "/images/places/8.webp"
+    },
+    {
+      "id": 9,
+      "name": "Toma Tungi",
+      "bnName": "তোমা তুঙ্গী",
+      "category": "Mountain",
+      "area": "Thanchi",
+      "tagline": "Panoramic cloud ridge overlooking Thanchi & Keokradong",
+      "description": "A scenic hilltop viewpoint developed near Thanchi offering 360-degree vistas of Tazingdong, Keokradong, Dim Pahar, and the meandering Sangu valley below.",
+      "difficulty": "Easy",
+      "bestSeason": "Oct – Mar",
+      "permitRequired": true,
+      "howToReach": "Thanchi Bazar → 20 min drive by bike or Chander Gari up the ridge road.",
+      "highlights": [
+        "360° Horizon",
+        "Sunrise & Clouds",
+        "Zero-Trek Viewpoint"
+      ],
+      "image": "/images/places/9.webp"
+    },
+    {
+      "id": 10,
+      "name": "Sangu River",
+      "bnName": "সাঙ্গু নদী",
+      "category": "River",
+      "area": "Thanchi",
+      "tagline": "Wild emerald lifeline carving through Bandarban’s canyons",
+      "description": "One of the few rivers originating within Bangladesh, the Sangu snakes through Thanchi’s dramatic gorges, boulders, and tribal hamlets—serving as both highway and scenic marvel.",
+      "difficulty": "Easy",
+      "bestSeason": "Sep – Apr",
+      "permitRequired": true,
+      "howToReach": "Accessible at Bandarban Sadar, Ruma, and Thanchi Ghat.",
+      "highlights": [
+        "River Cruising",
+        "Rocky Rapids",
+        "Morning Mist"
+      ],
+      "image": "/images/places/10.webp"
+    },
+    {
+      "id": 11,
+      "name": "Langlok Falls",
+      "bnName": "লাংলক ঝর্ণা",
+      "category": "Waterfall",
+      "area": "Thanchi",
+      "tagline": "Towering multi-hundred-foot cascade in deep Thanchi",
+      "description": "Often cited alongside Baklai as one of the tallest waterfalls in Bangladesh, Langlok plunges dramatically down sheer dark slate cliffs inside dense highland rainforest.",
+      "difficulty": "Extreme",
+      "bestSeason": "Aug – Nov",
+      "permitRequired": true,
+      "howToReach": "Multi-day trek from Thanchi via Tindu / Baklai border ridges with an expert guide.",
+      "highlights": [
+        "Giant Drop",
+        "Unexplored Trail",
+        "Rainforest Canopy"
+      ],
+      "image": "/images/places/11.webp"
+    },
+    {
+      "id": 12,
+      "name": "Shoingong Falls",
+      "bnName": "শৈংঙং ঝর্ণা",
+      "category": "Waterfall",
+      "area": "Thanchi",
+      "tagline": "Hidden remote waterfall tucked inside Thanchi jungles",
+      "description": "A little-known highland cascade fed by seasonal mountain streams, visited only by seasoned trekkers exploring Thanchi’s offbeat eastern ridgelines.",
+      "difficulty": "Extreme",
+      "bestSeason": "Jul – Nov",
+      "permitRequired": true,
+      "howToReach": "Guided jungle trek from Thanchi / Remakri interior paras.",
+      "highlights": [
+        "Offbeat Cascade",
+        "Untouched Forest",
+        "Monsoon Flow"
+      ],
+      "image": "/images/places/12.webp"
+    },
+    {
+      "id": 13,
+      "name": "Mim Bokkhia Falls",
+      "bnName": "মিম বকখিয়া ঝর্ণা",
+      "category": "Waterfall",
+      "area": "Thanchi",
+      "tagline": "Secluded woodland waterfall off the Thanchi trekking circuit",
+      "description": "Tucked away in steep bamboo-clad ravines of Thanchi, Mim Bokkhia rewards explorers with cool misty spray and complete solitude away from crowded routes.",
+      "difficulty": "Extreme",
+      "bestSeason": "Aug – Dec",
+      "permitRequired": true,
+      "howToReach": "Remote foot trail from Thanchi tribal settlements with local indigenous guide.",
+      "highlights": [
+        "Deep Solitude",
+        "Bamboo Ravine",
+        "Clear Stream"
+      ],
+      "image": "/images/places/13.webp"
+    },
+    {
+      "id": 14,
+      "name": "Tar Pi Falls",
+      "bnName": "তার পি ঝর্ণা",
+      "category": "Waterfall",
+      "area": "Thanchi",
+      "tagline": "Wild step-rock waterfall in Thanchi’s interior",
+      "description": "A picturesque wild cascade dropping across moss-draped stone ledges along a hidden Thanchi stream trail, thriving with ferns and mountain birds.",
+      "difficulty": "Challenging",
+      "bestSeason": "Jul – Nov",
+      "permitRequired": true,
+      "howToReach": "Trek from Thanchi interior trails via local para guides.",
+      "highlights": [
+        "Stepped Rocks",
+        "Wild Ferns",
+        "Raw Nature"
+      ],
+      "image": "/images/places/14.webp"
+    },
+    {
+      "id": 15,
+      "name": "Tar Te Falls",
+      "bnName": "তার তে ঝর্ণা",
+      "category": "Waterfall",
+      "area": "Thanchi",
+      "tagline": "Twin jungle cascade near Tar Pi stream",
+      "description": "Neighboring Tar Pi Falls in Thanchi’s rugged highlands, Tar Te tumbles through narrow rock chutes into a tranquil shaded forest basin.",
+      "difficulty": "Challenging",
+      "bestSeason": "Jul – Nov",
+      "permitRequired": true,
+      "howToReach": "Same interior Thanchi stream corridor as Tar Pi Falls.",
+      "highlights": [
+        "Forest Basin",
+        "Hidden Stream",
+        "Trekker Gem"
+      ],
+      "image": "/images/places/15.webp"
+    },
+    {
+      "id": 16,
+      "name": "Baklai Falls",
+      "bnName": "বাকলাই ঝর্ণা",
+      "category": "Waterfall",
+      "area": "Thanchi",
+      "tagline": "Widely celebrated as Bangladesh’s tallest (~380 ft) waterfall",
+      "description": "Towering roughly 380 feet near Baklai Para on the Thanchi-Ruma border, Baklai Falls thunders down a vertical rock face surrounded by misty cloud forest.",
+      "difficulty": "Extreme",
+      "bestSeason": "Aug – Nov",
+      "permitRequired": true,
+      "howToReach": "Trek from Thanchi via Tutong Para / Baklai Para (6–8 hrs) or from Ruma via Keokradong-Thanchi trail.",
+      "highlights": [
+        "~380 ft Drop",
+        "Cloud Forest",
+        "Baklai Para"
+      ],
+      "image": "/images/places/16.webp"
+    },
+    {
+      "id": 17,
+      "name": "Kumari Falls",
+      "bnName": "কুমারী ঝর্ণা",
+      "category": "Waterfall",
+      "area": "Thanchi",
+      "tagline": "Serene virgin cascade along a quiet mountain stream",
+      "description": "True to its name, Kumari Falls remains pristine and untouched, flowing cleanly over dark boulders inside Thanchi’s remote hill valleys.",
+      "difficulty": "Challenging",
+      "bestSeason": "Aug – Dec",
+      "permitRequired": true,
+      "howToReach": "Guided trek from Thanchi Bazar via nearby jhiri stream trails.",
+      "highlights": [
+        "Pristine Water",
+        "Quiet Trail",
+        "Boulder Pool"
+      ],
+      "image": "/images/places/17.webp"
+    },
+    {
+      "id": 18,
+      "name": "Andharmanik",
+      "bnName": "আন্ধারমানিক",
+      "category": "Mountain",
+      "area": "Thanchi",
+      "tagline": "Mystical deep-valley border outpost & highland ridge",
+      "description": "Known locally as the \"dark jewel\" for its dense canopy and deep misty valleys near the upper Sangu, Andharmanik is a legendary frontier landmark for wilderness expeditions.",
+      "difficulty": "Extreme",
+      "bestSeason": "Nov – Feb",
+      "permitRequired": true,
+      "howToReach": "Upper Sangu expedition from Remakri / Boro Modok with strict BGB clearance.",
+      "highlights": [
+        "Misty Canopy",
+        "Frontier Trail",
+        "Upper Sangu"
+      ],
+      "image": "/images/places/18.webp"
+    },
+    {
+      "id": 19,
+      "name": "Moudak Tang",
+      "bnName": "মৌদক তাং",
+      "category": "Mountain",
+      "area": "Thanchi",
+      "tagline": "Mighty border massif in the Mowdok range",
+      "description": "Part of the towering Mowdok ridge straddling the southeastern frontier, offering vast unbroken views across endless green folds of Bandarban and Arakan hills.",
+      "difficulty": "Extreme",
+      "bestSeason": "Nov – Feb",
+      "permitRequired": true,
+      "howToReach": "Thanchi → Remakri → Nafakhum / Boro Modok border trekking corridor.",
+      "highlights": [
+        "Border Ridge",
+        "High Altitude",
+        "Cloud Sea"
+      ],
+      "image": "/images/places/19.webp"
+    },
+    {
+      "id": 20,
+      "name": "Dim Hill",
+      "bnName": "ডিম পাহাড়",
+      "category": "Mountain",
+      "area": "Thanchi",
+      "tagline": "Highest motorable mountain pass in Bangladesh (~2,500 ft)",
+      "description": "Connecting Alikadam and Thanchi along a serpentine ridge road, Dim Pahar (\"Egg Hill\") lets riders and travelers cruise straight through drifting clouds at ~2,500 feet.",
+      "difficulty": "Easy",
+      "bestSeason": "Oct – Mar",
+      "permitRequired": true,
+      "howToReach": "Motorbike or Chander Gari along the 33-km Thanchi–Alikadam Highway.",
+      "highlights": [
+        "Highest Road Pass",
+        "Biker Paradise",
+        "Above the Clouds"
+      ],
+      "image": "/images/places/20.webp"
+    },
+    {
+      "id": 21,
+      "name": "Langfi Tang",
+      "bnName": "লাংফি তাং",
+      "category": "Mountain",
+      "area": "Thanchi",
+      "tagline": "Unexplored jungle summit in Thanchi’s eastern folds",
+      "description": "A rugged high ridge veiled in bamboo thickets and wild orchids, cherished by hardcore mountaineers mapping Thanchi’s lesser-climbed peaks.",
+      "difficulty": "Extreme",
+      "bestSeason": "Nov – Feb",
+      "permitRequired": true,
+      "howToReach": "Expedition trek from Thanchi border villages with indigenous trackers.",
+      "highlights": [
+        "Wild Orchids",
+        "Uncharted Summit",
+        "Ridge Trek"
+      ],
+      "image": "/images/places/21.webp"
+    },
+    {
+      "id": 22,
+      "name": "Murifa Hill",
+      "bnName": "মুরিফা পাহাড়",
+      "category": "Mountain",
+      "area": "Thanchi",
+      "tagline": "Quiet highland ridge overlooking Thanchi’s valleys",
+      "description": "A remote hill crest dotted with traditional jhum cultivation patches and sweeping vistas over swirling valley fog at dawn.",
+      "difficulty": "Challenging",
+      "bestSeason": "Oct – Feb",
+      "permitRequired": true,
+      "howToReach": "Guided hill hike from Thanchi Bazar / nearby para settlements.",
+      "highlights": [
+        "Jhum Terraces",
+        "Dawn Fog",
+        "Peaceful Ridge"
+      ],
+      "image": "/images/places/22.webp"
+    },
+    {
+      "id": 23,
+      "name": "Naparai Tang",
+      "bnName": "নাপারাই তাং",
+      "category": "Mountain",
+      "area": "Thanchi",
+      "tagline": "Remote highland crest along the southeastern skyline",
+      "description": "An off-the-grid Thanchi mountain ridge offering raw expedition terrain, dramatic steep ascents, and untouched panoramic horizons.",
+      "difficulty": "Extreme",
+      "bestSeason": "Nov – Feb",
+      "permitRequired": true,
+      "howToReach": "Multi-day guided mountain trek from Thanchi interior paras.",
+      "highlights": [
+        "Skyline Views",
+        "Off-Grid Trek",
+        "Pure Wilderness"
+      ],
+      "image": "/images/places/23.webp"
+    },
+    {
+      "id": 24,
+      "name": "Boga Lake",
+      "bnName": "বগা লেক",
+      "category": "Lake",
+      "area": "Ruma",
+      "tagline": "Mystical sky-blue crater lake perched at ~1,200 feet",
+      "description": "Surrounded by misty hills and a welcoming Bawm village, Bogakine Lake is Bangladesh’s most iconic natural highland lake—celebrated for campfire nights, reflections, and stargazing.",
+      "difficulty": "Moderate",
+      "bestSeason": "Oct – Apr",
+      "permitRequired": true,
+      "howToReach": "Bandarban Sadar → Ruma Bazar → Chander Gari to Boga Lake (2–2.5 hrs).",
+      "highlights": [
+        "Blue Waters",
+        "Bawm Village",
+        "Campfire & Stargazing"
+      ],
+      "image": "/images/places/24.webp"
+    },
+    {
+      "id": 25,
+      "name": "Keokradong",
+      "bnName": "কেওক্রাডং",
+      "category": "Mountain",
+      "area": "Ruma",
+      "tagline": "Iconic misty summit (~986 m) above a sea of clouds",
+      "description": "For decades the most famous peak in Bangladesh, Keokradong offers a thrilling ridge hike past Chingri Waterfall and Darjeeling Para to a cloud-kissed summit plateau.",
+      "difficulty": "Challenging",
+      "bestSeason": "Oct – Mar",
+      "permitRequired": true,
+      "howToReach": "Boga Lake → 3–4 hrs scenic ridge trek via Chingri Waterfall & Darjeeling Para.",
+      "highlights": [
+        "Summit Sunrise",
+        "Cloud Blanket",
+        "Classic Trek"
+      ],
+      "image": "/images/places/25.webp"
+    },
+    {
+      "id": 26,
+      "name": "Jadipai Waterfall",
+      "bnName": "জাদিপাই ঝর্ণা",
+      "category": "Waterfall",
+      "area": "Ruma",
+      "tagline": "Wide, thunderous multi-stream waterfall below Keokradong",
+      "description": "One of Bangladesh’s widest and most majestic waterfalls, plunging into a jade-green basin reached via a steep rainforest descent past Passing Para and Jadipai Para.",
+      "difficulty": "Challenging",
+      "bestSeason": "Aug – Dec",
+      "permitRequired": true,
+      "howToReach": "Keokradong → Passing Para → 1.5–2 hrs steep downhill trek to Jadipai.",
+      "highlights": [
+        "Wide Cascade",
+        "Rainbow Mist",
+        "Jungle Descent"
+      ],
+      "image": "/images/places/26.webp"
+    },
+    {
+      "id": 27,
+      "name": "Rijuk Waterfall",
+      "bnName": "রিজুক ঝর্ণা",
+      "category": "Waterfall",
+      "area": "Ruma",
+      "tagline": "Year-round 300-foot cascade pouring straight into Sangu River",
+      "description": "Unlike seasonal falls, Rijuk flows all year round from high cliffs directly into the Sangu River—making it an accessible boat-trip jewel from Ruma Bazar.",
+      "difficulty": "Easy",
+      "bestSeason": "Year-round",
+      "permitRequired": true,
+      "howToReach": "Ruma Bazar → 45–60 min engine boat ride upstream on the Sangu River.",
+      "highlights": [
+        "Year-Round Flow",
+        "Riverfront Fall",
+        "Boat Access"
+      ],
+      "image": "/images/places/27.webp"
+    },
+    {
+      "id": 28,
+      "name": "Sungsungpara",
+      "bnName": "সুংসুংপাড়া",
+      "category": "Village",
+      "area": "Ruma",
+      "tagline": "Tranquil hilltop indigenous village on deep Ruma trails",
+      "description": "A neat, hospitable mountain settlement perched on high ridges of Ruma, known for traditional bamboo stilt houses, wooden churches, and sweeping sunrise views.",
+      "difficulty": "Challenging",
+      "bestSeason": "Oct – Mar",
+      "permitRequired": true,
+      "howToReach": "Trekking route connecting Ruma / Boga Lake / Tazingdong interior trails.",
+      "highlights": [
+        "Stilt Houses",
+        "Tribal Culture",
+        "Ridge Sunrise"
+      ],
+      "image": "/images/places/28.webp"
+    },
+    {
+      "id": 29,
+      "name": "Tazingdong",
+      "bnName": "তাজিংডং (বিজয়)",
+      "category": "Mountain",
+      "area": "Ruma",
+      "tagline": "Officially recognized \"Bijoy\" peak amidst deep Ruma ranges",
+      "description": "Standing over 1,000 meters in Ruma Upazila, Tazingdong (also called Bijoy) challenges trekkers with rolling grass ridges, dense forests, and vast frontier views.",
+      "difficulty": "Extreme",
+      "bestSeason": "Nov – Feb",
+      "permitRequired": true,
+      "howToReach": "Ruma Bazar → Remakri Pransa → Sungsungpara → Summit trek (2 days).",
+      "highlights": [
+        "High Summit",
+        "Rolling Ridges",
+        "Expedition Peak"
+      ],
+      "image": "/images/places/29.webp"
+    },
+    {
+      "id": 30,
+      "name": "Raikkhong Lake",
+      "bnName": "রাইক্ষ্যং লেক",
+      "category": "Lake",
+      "area": "Ruma",
+      "tagline": "Highest natural highland lake in Bangladesh (~2,200 ft)",
+      "description": "Far more remote than Boga Lake, Raikkhong (Pukur Para Lake) sits high in the Ruma–Belaichhari frontier, surrounded by pristine hill forests and silent waters.",
+      "difficulty": "Extreme",
+      "bestSeason": "Nov – Feb",
+      "permitRequired": true,
+      "howToReach": "Multi-day trek from Ruma Bazar via Pukur Para (guide & permits required).",
+      "highlights": [
+        "Highest Lake",
+        "Untouched Shores",
+        "Deep Trek"
+      ],
+      "image": "/images/places/30.webp"
+    },
+    {
+      "id": 31,
+      "name": "Chingri Waterfall",
+      "bnName": "চিংড়ি ঝর্ণা",
+      "category": "Waterfall",
+      "area": "Ruma",
+      "tagline": "Crystal-clear rock cascade on the Boga–Keokradong trail",
+      "description": "A refreshing rocky waterfall nestled right beside the trekking route between Boga Lake and Keokradong, famous for cool pools and mossy boulders.",
+      "difficulty": "Moderate",
+      "bestSeason": "Jul – Jan",
+      "permitRequired": true,
+      "howToReach": "45 min walk from Boga Lake toward Keokradong.",
+      "highlights": [
+        "Trail Refreshment",
+        "Clear Rock Pools",
+        "Easy Side-Hike"
+      ],
+      "image": "/images/places/31.webp"
+    },
+    {
+      "id": 32,
+      "name": "Jingsiam Waterfall",
+      "bnName": "জিংসিয়াম ঝর্ণা",
+      "category": "Waterfall",
+      "area": "Ruma",
+      "tagline": "Twin-tiered hidden waterfall near Pransa & Boga trails",
+      "description": "A breathtaking multi-tiered waterfall veiled by lush green overhangs in Ruma’s interior, named in Bawm heritage and adored by offbeat waterfall hunters.",
+      "difficulty": "Challenging",
+      "bestSeason": "Aug – Dec",
+      "permitRequired": true,
+      "howToReach": "Trek from Ruma / Boga Lake region via local Bawm village guides.",
+      "highlights": [
+        "Multi-Tiered",
+        "Green Canopy",
+        "Hidden Gem"
+      ],
+      "image": "/images/places/32.webp"
+    },
+    {
+      "id": 33,
+      "name": "Lunglei Cham",
+      "bnName": "লুংলেই চাম",
+      "category": "Mountain",
+      "area": "Ruma",
+      "tagline": "Steep sandstone-crested ridge in wild Ruma",
+      "description": "A dramatic mountain crest featuring windswept grassy slopes and sweeping perspectives over Ruma’s labyrinthine valleys and stream basins.",
+      "difficulty": "Extreme",
+      "bestSeason": "Nov – Feb",
+      "permitRequired": true,
+      "howToReach": "Guided expedition trek from Ruma interior tribal settlements.",
+      "highlights": [
+        "Grassy Slopes",
+        "Remote Crest",
+        "Wilderness Panorama"
+      ],
+      "image": "/images/places/33.webp"
+    },
+    {
+      "id": 34,
+      "name": "Tinap Saitar",
+      "bnName": "তিনাপ সাইতার",
+      "category": "Waterfall",
+      "area": "Ruma",
+      "tagline": "Monumental emerald waterfall deep in the Ruma–Rowangchhari gorge",
+      "description": "Known locally as Paindu Saitar, Tinap Saitar thunders into a vast turquoise canyon pool surrounded by towering rock walls—one of the grandest waterfall treks in Bandarban.",
+      "difficulty": "Extreme",
+      "bestSeason": "Sep – Dec",
+      "permitRequired": true,
+      "howToReach": "Rowangchhari / Ruma → Ronin Para → 3–4 hrs steep stream trek.",
+      "highlights": [
+        "Turquoise Gorge",
+        "Mega Cascade",
+        "Ronin Para Trail"
+      ],
+      "image": "/images/places/34.webp"
+    },
+    {
+      "id": 35,
+      "name": "Faipi Falls",
+      "bnName": "ফাইপি ঝর্ণা",
+      "category": "Waterfall",
+      "area": "Ruma",
+      "tagline": "Graceful veil waterfall tucked in Ruma’s bamboo valleys",
+      "description": "A slender, serene waterfall spilling gracefully over dark slate cliffs into a misty gorge along Ruma’s lesser-traveled forest streams.",
+      "difficulty": "Challenging",
+      "bestSeason": "Aug – Nov",
+      "permitRequired": true,
+      "howToReach": "Guided jungle hike from Ruma Bazar / nearby Bawm paras.",
+      "highlights": [
+        "Veil Drop",
+        "Slate Cliffs",
+        "Peaceful Gorge"
+      ],
+      "image": "/images/places/35.webp"
+    },
+    {
+      "id": 36,
+      "name": "Double Falls",
+      "bnName": "ডাবল ফলস (ত্লাবং)",
+      "category": "Waterfall",
+      "area": "Ruma",
+      "tagline": "Twin side-by-side cascades known as Tlaboang Waterfall",
+      "description": "Two parallel waterfalls plunging together down a mossy cliffside into a shared rocky basin—one of Ruma’s most photogenic trekking rewards near Sungsungpara.",
+      "difficulty": "Extreme",
+      "bestSeason": "Aug – Dec",
+      "permitRequired": true,
+      "howToReach": "Ruma → Boga Lake → Keokradong / Sungsungpara → Steep descent to Tlaboang.",
+      "highlights": [
+        "Twin Streams",
+        "Tlaboang Basin",
+        "Iconic Photo Spot"
+      ],
+      "image": "/images/places/36.webp"
+    },
+    {
+      "id": 37,
+      "name": "Dhupanichora Falls",
+      "bnName": "ধুপানিছড়া ঝর্ণা",
+      "category": "Waterfall",
+      "area": "Ruma",
+      "tagline": "Misty forest cascade shimmering in dappled sunlight",
+      "description": "Framed by giant ferns and mossy tree trunks, Dhupanichora (“incense-mist waterfall”) fills its narrow ravine with fine cooling spray.",
+      "difficulty": "Challenging",
+      "bestSeason": "Aug – Dec",
+      "permitRequired": true,
+      "howToReach": "Guided trek along Ruma–Belaichhari bordering forest trails.",
+      "highlights": [
+        "Misty Spray",
+        "Fern Ravine",
+        "Forest Trek"
+      ],
+      "image": "/images/places/37.webp"
+    },
+    {
+      "id": 38,
+      "name": "Rumanapara Falls",
+      "bnName": "রুমানাপাড়া ঝর্ণা",
+      "category": "Waterfall",
+      "area": "Ruma",
+      "tagline": "Village-side cascade near the historic Rumanapara trail",
+      "description": "Located near Rumanapara on the trek toward Keokradong and Boga Lake routes, offering sparkling fresh hill water and quiet picnic rocks.",
+      "difficulty": "Moderate",
+      "bestSeason": "Jul – Dec",
+      "permitRequired": true,
+      "howToReach": "Trek from Ruma Bazar via Rumanapara.",
+      "highlights": [
+        "Village Trail",
+        "Fresh Hill Water",
+        "Scenic Rocks"
+      ],
+      "image": "/images/places/38.webp"
+    },
+    {
+      "id": 39,
+      "name": "Chingri Jhiri",
+      "bnName": "চিংড়ি ঝিরি",
+      "category": "Stream",
+      "area": "Ruma",
+      "tagline": "Crystal boulder-strewn stream winding below Keokradong",
+      "description": "A lively mountain stream littered with smooth river stones and clear shallow pools where trekkers wade and refill cool water on their climb up Keokradong.",
+      "difficulty": "Moderate",
+      "bestSeason": "Oct – Mar",
+      "permitRequired": true,
+      "howToReach": "30–45 min walk along the trail out of Boga Lake.",
+      "highlights": [
+        "Stream Crossing",
+        "Smooth Boulders",
+        "Cool Pools"
+      ],
+      "image": "/images/places/39.webp"
+    },
+    {
+      "id": 40,
+      "name": "Patang Jhiri",
+      "bnName": "পাতাং ঝিরি",
+      "category": "Stream",
+      "area": "Ruma",
+      "tagline": "Wild canyon stream carving deep into Ruma’s hills",
+      "description": "An adventurous stream-trek corridor lined with overhanging vines, smooth slickrock slides, and hidden plunge pools.",
+      "difficulty": "Challenging",
+      "bestSeason": "Sep – Feb",
+      "permitRequired": true,
+      "howToReach": "Ruma Bazar → Local guide trail into Patang Jhiri canyon.",
+      "highlights": [
+        "Aquatic Trek",
+        "Slickrock Slides",
+        "Jungle Canopy"
+      ],
+      "image": "/images/places/40.webp"
+    },
+    {
+      "id": 41,
+      "name": "Reang Lake",
+      "bnName": "রিয়াং লেক",
+      "category": "Lake",
+      "area": "Ruma",
+      "tagline": "Secluded highland waterbody hidden in Ruma’s interior",
+      "description": "A quiet natural hill lake surrounded by untouched forest slopes, offering calm reflections and birdwatching far from busy trails.",
+      "difficulty": "Challenging",
+      "bestSeason": "Oct – Mar",
+      "permitRequired": true,
+      "howToReach": "Guided trek from Ruma Bazar toward Reang river valley.",
+      "highlights": [
+        "Mirror Water",
+        "Birdlife",
+        "Zero Crowds"
+      ],
+      "image": "/images/places/41.webp"
+    },
+    {
+      "id": 42,
+      "name": "Reang River",
+      "bnName": "রিয়াং নদী",
+      "category": "River",
+      "area": "Ruma",
+      "tagline": "Winding hill tributary feeding Ruma’s fertile valleys",
+      "description": "A scenic mountain river meandering between steep bamboo banks and pebble bars, guiding trekkers deep into Ruma’s remote valleys.",
+      "difficulty": "Moderate",
+      "bestSeason": "Oct – Apr",
+      "permitRequired": true,
+      "howToReach": "Accessible via Ruma Bazar interior valley tracks.",
+      "highlights": [
+        "Pebble Banks",
+        "Bamboo Groves",
+        "Valley Trail"
+      ],
+      "image": "/images/places/42.webp"
+    },
+    {
+      "id": 43,
+      "name": "Lung Puk Cave",
+      "bnName": "লুং পুক গুহা",
+      "category": "Cave",
+      "area": "Ruma",
+      "tagline": "Mysterious dark rock cavern tucked in Ruma’s cliffs",
+      "description": "An intriguing natural stone cave nestled amidst rugged Ruma hillsides, explored with headlamps and local Bawm guides.",
+      "difficulty": "Challenging",
+      "bestSeason": "Nov – Mar",
+      "permitRequired": true,
+      "howToReach": "Ruma Bazar → Guided hike into surrounding limestone/sandstone ridges.",
+      "highlights": [
+        "Natural Cavern",
+        "Rock Formations",
+        "Headlamp Adventure"
+      ],
+      "image": "/images/places/43.webp"
+    },
+    {
+      "id": 44,
+      "name": "Tu Ku Tum Falls",
+      "bnName": "তু কু তুম ঝর্ণা",
+      "category": "Waterfall",
+      "area": "Ruma",
+      "tagline": "Musical jungle cascade echoing through narrow cliffs",
+      "description": "Named after the rhythmic echo of water drumming against stone ledges, Tu Ku Tum is a hidden monsoon marvel in Ruma’s wilderness.",
+      "difficulty": "Extreme",
+      "bestSeason": "Aug – Nov",
+      "permitRequired": true,
+      "howToReach": "Deep jungle trek from Ruma interior paras with local guide.",
+      "highlights": [
+        "Echoing Gorge",
+        "Wild Monsoon Flow",
+        "Untouched"
+      ],
+      "image": "/images/places/44.webp"
+    },
+    {
+      "id": 45,
+      "name": "Cheydlang Falls",
+      "bnName": "চেইদলাং ঝর্ণা",
+      "category": "Waterfall",
+      "area": "Ruma",
+      "tagline": "Steep stepped waterfall in Ruma’s remote southern ridge",
+      "description": "A dramatic wild cascade spilling down dark jagged stone steps amid dense evergreen forest and wild banana groves.",
+      "difficulty": "Extreme",
+      "bestSeason": "Aug – Dec",
+      "permitRequired": true,
+      "howToReach": "Multi-hour guided forest trek from Ruma Upazila.",
+      "highlights": [
+        "Stepped Cliffs",
+        "Evergreen Forest",
+        "Offbeat"
+      ],
+      "image": "/images/places/45.webp"
+    },
+    {
+      "id": 46,
+      "name": "Mount Kapital",
+      "bnName": "মাউন্ট ক্যাপিটাল",
+      "category": "Mountain",
+      "area": "Ruma",
+      "tagline": "Flat-topped highland peak famed for cloud-sea sunrises",
+      "description": "Rising sharply above surrounding valleys, Mount Kapital rewards tough climbers with unobstructed 360-degree sunrise views above drifting blankets of cloud.",
+      "difficulty": "Extreme",
+      "bestSeason": "Nov – Feb",
+      "permitRequired": true,
+      "howToReach": "Ruma / Rowangchhari trek via Ronin Para & Sippi corridor.",
+      "highlights": [
+        "Cloud Sunrise",
+        "Broad Summit",
+        "Highland Ridge"
+      ],
+      "image": "/images/places/46.webp"
+    },
+    {
+      "id": 47,
+      "name": "Table Hill",
+      "bnName": "টেবিল হিল",
+      "category": "Mountain",
+      "area": "Ruma",
+      "tagline": "Distinctive plateau summit resembling a giant tabletop",
+      "description": "A unique flat-crested mountain near Ruma’s high-peak circuit, ideal for ridge camping and watching golden twilight fade over the Chittagong Hill Tracts.",
+      "difficulty": "Extreme",
+      "bestSeason": "Nov – Feb",
+      "permitRequired": true,
+      "howToReach": "Guided highland trek via Ruma interior peak routes.",
+      "highlights": [
+        "Plateau Summit",
+        "Camping Spot",
+        "Golden Twilight"
+      ],
+      "image": "/images/places/47.webp"
+    },
+    {
+      "id": 48,
+      "name": "Damtua Waterfall",
+      "bnName": "দামতুয়া ঝর্ণা",
+      "category": "Waterfall",
+      "area": "Alikadam",
+      "tagline": "Turquoise plunge-pool cascade hidden in Alikadam’s hills",
+      "description": "One of Alikadam’s crown jewels—a wide, sun-dappled waterfall tumbling down sculpted rock shelves into a crystal emerald pool after a thrilling stream-and-ridge hike.",
+      "difficulty": "Challenging",
+      "bestSeason": "Aug – Jan",
+      "permitRequired": true,
+      "howToReach": "Alikadam → 17 km along Thanchi road (Aduram Para) → 2.5 hrs trek to Damtua.",
+      "highlights": [
+        "Sculpted Rock Pool",
+        "Stream Trail",
+        "Aduram Para"
+      ],
+      "image": "/images/places/48.webp"
+    },
+    {
+      "id": 49,
+      "name": "Ali's Tunnel",
+      "bnName": "আলীর সুড়ঙ্গ",
+      "category": "Tunnel",
+      "area": "Alikadam",
+      "tagline": "Mysterious subterranean rock tunnel inside Alikadam hills",
+      "description": "A thrilling natural rock tunnel system (Alir Guha) featuring three dark chambers carved through mountain stone where explorers wade through cool water by torchlight.",
+      "difficulty": "Moderate",
+      "bestSeason": "Oct – Apr",
+      "permitRequired": false,
+      "howToReach": "Alikadam Bazar → Toin Khal crossing → 45 min hike up to the cave entrance.",
+      "highlights": [
+        "3 Cave Chambers",
+        "Torchlight Trek",
+        "Ancient Legend"
+      ],
+      "image": "/images/places/49.webp"
+    },
+    {
+      "id": 50,
+      "name": "Mirinja",
+      "bnName": "মিরিঞ্জা",
+      "category": "Viewpoint",
+      "area": "Alikadam",
+      "tagline": "Cloud-kissed ridge overlooking Matamuhuri & Bay of Bengal",
+      "description": "Elevated along the Lama–Alikadam border ridge, Mirinja treats travelers to sweeping sunset horizons, cool mountain breezes, and endless sea-of-clouds mornings.",
+      "difficulty": "Easy",
+      "bestSeason": "Oct – Mar",
+      "permitRequired": false,
+      "howToReach": "Chakaria → Lama–Alikadam road right up to Mirinja hilltop.",
+      "highlights": [
+        "Sea of Clouds",
+        "Easy Access",
+        "Sunset Horizon"
+      ],
+      "image": "/images/places/50.webp"
+    },
+    {
+      "id": 51,
+      "name": "Thaan Kowain Falls",
+      "bnName": "থান কোয়াইন ঝর্ণা",
+      "category": "Waterfall",
+      "area": "Alikadam",
+      "tagline": "Wild multi-stepped cascade along Alikadam’s border streams",
+      "description": "A dramatic remote waterfall deep within Alikadam’s bamboo canyons, admired for its roaring monsoon curtain and untouched rocky gorge.",
+      "difficulty": "Extreme",
+      "bestSeason": "Aug – Dec",
+      "permitRequired": true,
+      "howToReach": "Alikadam → Remote trek via Poamuhuri / interior Mro villages.",
+      "highlights": [
+        "Bamboo Canyon",
+        "Mro Heritage",
+        "Raw Adventure"
+      ],
+      "image": "/images/places/51.webp"
+    },
+    {
+      "id": 52,
+      "name": "Kra Taung Falls",
+      "bnName": "ক্রা তাউং ঝর্ণা",
+      "category": "Waterfall",
+      "area": "Alikadam",
+      "tagline": "Secluded forest waterfall cascading beneath jungle vines",
+      "description": "Tucked away inside Alikadam’s dense hill tracts, Kra Taung flows cleanly down dark stone chutes into a shaded pool ideal for weary trekkers.",
+      "difficulty": "Challenging",
+      "bestSeason": "Aug – Nov",
+      "permitRequired": true,
+      "howToReach": "Guided trek from Alikadam / Thanchi road trailheads.",
+      "highlights": [
+        "Shaded Pool",
+        "Jungle Vines",
+        "Quiet Escape"
+      ],
+      "image": "/images/places/52.webp"
+    },
+    {
+      "id": 53,
+      "name": "Palongh Khiyang",
+      "bnName": "পালং খিয়াং",
+      "category": "Waterfall",
+      "area": "Alikadam",
+      "tagline": "Deep-forest stream & cascade corridor in Alikadam",
+      "description": "A crystalline hill stream and waterfall system winding past rocky gorges, wild orchids, and remote Mro settlements.",
+      "difficulty": "Extreme",
+      "bestSeason": "Sep – Jan",
+      "permitRequired": true,
+      "howToReach": "Alikadam Bazar → Boat/trek into upper Matamuhuri & Khiyang trails.",
+      "highlights": [
+        "Stream Gorge",
+        "Orchid Trail",
+        "Remote Khiyang"
+      ],
+      "image": "/images/places/53.webp"
+    },
+    {
+      "id": 54,
+      "name": "Jamrum Waterfall",
+      "bnName": "জামরুম ঝর্ণা",
+      "category": "Waterfall",
+      "area": "Alikadam",
+      "tagline": "Hidden multi-drop cascade in Alikadam’s eastern reserve",
+      "description": "Flowing through shaded forest ravines, Jamrum Waterfall delights adventure seekers with cool emerald rock basins and dramatic monsoon spray.",
+      "difficulty": "Challenging",
+      "bestSeason": "Aug – Dec",
+      "permitRequired": true,
+      "howToReach": "Alikadam → Guided hike along Dim Pahar / interior stream trails.",
+      "highlights": [
+        "Emerald Basin",
+        "Forest Ravine",
+        "Offbeat Trail"
+      ],
+      "image": "/images/places/54.webp"
+    },
+    {
+      "id": 55,
+      "name": "Ladmerak Falls",
+      "bnName": "লাদমেরাক ঝর্ণা",
+      "category": "Waterfall",
+      "area": "Alikadam",
+      "tagline": "Untamed wilderness waterfall deep in Alikadam hills",
+      "description": "Rarely seen by outsiders, Ladmerak plunges down steep rainforest cliffs where gibbons and hornbills still echo through the canopy.",
+      "difficulty": "Extreme",
+      "bestSeason": "Aug – Nov",
+      "permitRequired": true,
+      "howToReach": "Expedition trek from Alikadam interior villages with local guide.",
+      "highlights": [
+        "Wildlife Canopy",
+        "Zero Crowds",
+        "Wild Drop"
+      ],
+      "image": "/images/places/55.webp"
+    },
+    {
+      "id": 56,
+      "name": "Tahai Falls",
+      "bnName": "তাহাই ঝর্ণা",
+      "category": "Waterfall",
+      "area": "Alikadam",
+      "tagline": "Sparkling rock-shelf waterfall off the Damtua corridor",
+      "description": "A charming hillside cascade feeding into Alikadam’s crystal-clear tributaries, offering slippery rock scrambles and pristine natural pools.",
+      "difficulty": "Challenging",
+      "bestSeason": "Aug – Dec",
+      "permitRequired": true,
+      "howToReach": "Trail branching off the Alikadam–Thanchi road near Damtua trailhead.",
+      "highlights": [
+        "Rock Shelves",
+        "Crystal Pool",
+        "Combine with Damtua"
+      ],
+      "image": "/images/places/56.webp"
+    },
+    {
+      "id": 57,
+      "name": "Rungrung Hill",
+      "bnName": "রুংরুং পাহাড়",
+      "category": "Mountain",
+      "area": "Alikadam",
+      "tagline": "Highland frontier ridge above the Matamuhuri basin",
+      "description": "A sweeping hill range in Alikadam renowned for rolling jhum hills, cool ridge winds, and expansive morning cloud views.",
+      "difficulty": "Challenging",
+      "bestSeason": "Oct – Mar",
+      "permitRequired": true,
+      "howToReach": "Alikadam → Interior ridge trek via local Mro para paths.",
+      "highlights": [
+        "Morning Clouds",
+        "Jhum Hills",
+        "Ridge Breeze"
+      ],
+      "image": "/images/places/57.webp"
+    },
+    {
+      "id": 58,
+      "name": "Kris Taung",
+      "bnName": "ক্রিস তাং",
+      "category": "Mountain",
+      "area": "Alikadam",
+      "tagline": "Famous 2,900+ ft summit in the Matamuhuri Reserve",
+      "description": "One of Alikadam’s highest and most celebrated peaks, famous among trekkers for its dramatic knife-edge climbs, wild forests, and golden cloud sunrises.",
+      "difficulty": "Extreme",
+      "bestSeason": "Nov – Feb",
+      "permitRequired": true,
+      "howToReach": "Alikadam → Duosari / Khemtung Para → Steep guided climb to Kris Taung.",
+      "highlights": [
+        "2,900+ ft Peak",
+        "Knife-Edge Ridge",
+        "Sunrise Views"
+      ],
+      "image": "/images/places/58.webp"
+    },
+    {
+      "id": 59,
+      "name": "Debotakhum",
+      "bnName": "দেবতাখুম",
+      "category": "Khum",
+      "area": "Rowangchhari",
+      "tagline": "Ethereal 600-meter canyon gorge navigated by bamboo raft",
+      "description": "Meaning \"Pond of the Gods,\" Debotakhum is a narrow, 50-to-70-foot-deep emerald canyon flanked by sheer 100-foot vertical cliffs—a surreal day-trip wonder.",
+      "difficulty": "Moderate",
+      "bestSeason": "Oct – Apr",
+      "permitRequired": true,
+      "howToReach": "Bandarban Sadar → Rowangchhari → Kachaptali → 1 hr walk to Shilbandha & Debotakhum.",
+      "highlights": [
+        "Bamboo Rafting",
+        "100 ft Cliffs",
+        "Emerald Gorge"
+      ],
+      "image": "/images/places/59.webp"
+    },
+    {
+      "id": 60,
+      "name": "Sippi Arsuang",
+      "bnName": "সিপ্পি আরসুয়াং",
+      "category": "Mountain",
+      "area": "Rowangchhari",
+      "tagline": "Towering ~3,000 ft jagged peak of Rowangchhari",
+      "description": "One of the grandest summits outside Thanchi-Ruma, Sippi Arsuang challenges climbers with steep bamboo ridges and rewards them with sweeping views across three districts.",
+      "difficulty": "Extreme",
+      "bestSeason": "Nov – Feb",
+      "permitRequired": true,
+      "howToReach": "Rowangchhari → Ronin Para → Guided ascent to Sippi Arsuang.",
+      "highlights": [
+        "~3,000 ft Summit",
+        "Ronin Para",
+        "360° Horizon"
+      ],
+      "image": "/images/places/60.webp"
+    },
+    {
+      "id": 61,
+      "name": "Tha-Pedala",
+      "bnName": "থা-পেদালা",
+      "category": "Mountain",
+      "area": "Rowangchhari",
+      "tagline": "Secluded highland ridge in Rowangchhari’s wild interior",
+      "description": "An unexplored wooded peak near Rowangchhari’s remote paras, rich in highland flora and serene morning mist rolling through neighboring gorges.",
+      "difficulty": "Challenging",
+      "bestSeason": "Nov – Mar",
+      "permitRequired": true,
+      "howToReach": "Rowangchhari → Guided trail from interior tribal settlements.",
+      "highlights": [
+        "Misty Ridges",
+        "Highland Flora",
+        "Off-Grid"
+      ],
+      "image": "/images/places/61.webp"
+    },
+    {
+      "id": 62,
+      "name": "O-Padela",
+      "bnName": "ও-পাদেলা",
+      "category": "Mountain",
+      "area": "Rowangchhari",
+      "tagline": "Twin companion crest across the Rowangchhari canyonlands",
+      "description": "Paired geographically with Tha-Pedala, O-Padela offers rugged trekking ridges, dramatic valley drop-offs, and untouched tribal trail networks.",
+      "difficulty": "Challenging",
+      "bestSeason": "Nov – Mar",
+      "permitRequired": true,
+      "howToReach": "Rowangchhari → Interior para trekking route with local guide.",
+      "highlights": [
+        "Twin Ridge",
+        "Valley Drop-Offs",
+        "Raw Trail"
+      ],
+      "image": "/images/places/62.webp"
+    },
+    {
+      "id": 63,
+      "name": "Toak Niladri",
+      "bnName": "তোয়াক নীলাদ্রি",
+      "category": "Viewpoint",
+      "area": "Naikhongchhari",
+      "tagline": "Peaceful border hilltop overlooking lush green folds",
+      "description": "A serene lesser-known viewpoint in Naikhongchhari where misty morning valleys and green rubber-and-forest hills stretch peacefully toward the horizon.",
+      "difficulty": "Easy",
+      "bestSeason": "Oct – Mar",
+      "permitRequired": false,
+      "howToReach": "Ramu / Cox’s Bazar → Naikhongchhari Bazar → Local transport to hilltop.",
+      "highlights": [
+        "Quiet Sunrise",
+        "Border Vistas",
+        "Zero Crowds"
+      ],
+      "image": "/images/places/63.webp"
+    },
+    {
+      "id": 64,
+      "name": "Naikhongchhari Lake",
+      "bnName": "নাইক্ষ্যংছড়ি লেক",
+      "category": "Lake",
+      "area": "Naikhongchhari",
+      "tagline": "Tranquil hill-rimmed lake with scenic suspension bridges",
+      "description": "Nestled among gentle green hillocks, Naikhongchhari’s scenic lake features hanging bridges, lakeside walkways, and peaceful paddle-boating spots.",
+      "difficulty": "Easy",
+      "bestSeason": "Oct – Apr",
+      "permitRequired": false,
+      "howToReach": "Cox’s Bazar / Ramu → 45 min drive to Naikhongchhari Upazila HQ.",
+      "highlights": [
+        "Hanging Bridge",
+        "Calm Boating",
+        "Family Friendly"
+      ],
+      "image": "/images/places/64.webp"
+    },
+    {
+      "id": 65,
+      "name": "Marayan Dong",
+      "bnName": "মরায়ন তং",
+      "category": "Mountain",
+      "area": "Lama",
+      "tagline": "Famous Buddhist hilltop & top camping peak of Lama",
+      "description": "Standing ~1,640 feet above Alikadam-Lama, Marayan Dong features an open grassy crest crowned with a serene Buddha statue and breathtaking 360-degree cloud sunrises.",
+      "difficulty": "Moderate",
+      "bestSeason": "Oct – Mar",
+      "permitRequired": false,
+      "howToReach": "Chakaria → Abbashi Para (Lama-Alikadam road) → 1.5–2 hr climb to summit.",
+      "highlights": [
+        "Summit Camping",
+        "Cloud Sea",
+        "Hilltop Buddha"
+      ],
+      "image": "/images/places/65.webp"
+    },
+    {
+      "id": 66,
+      "name": "Mirinja Valley",
+      "bnName": "মিরিঞ্জা ভ্যালি",
+      "category": "Viewpoint",
+      "area": "Lama",
+      "tagline": "Rising cloud-camping plateau (\"Mini Sajek of Bandarban\")",
+      "description": "Perched at ~1,500–1,800 feet in Lama, Mirinja Valley has exploded in popularity for its bamboo eco-platforms floating directly above dense morning cloud blankets.",
+      "difficulty": "Easy",
+      "bestSeason": "Sep – Mar",
+      "permitRequired": false,
+      "howToReach": "Chakaria → Lama Bazar → 20 min ride up to Mirinja Parjatan.",
+      "highlights": [
+        "Cloud Platforms",
+        "Sunset & Sunrise",
+        "Easy Weekend Trip"
+      ],
+      "image": "/images/places/66.webp"
+    },
+    {
+      "id": 67,
+      "name": "Fashiakhali Wildlife Sanctuary",
+      "bnName": "ফাসিয়াখালী বন্যপ্রাণী অভয়ারণ্য",
+      "category": "Forest",
+      "area": "Lama",
+      "tagline": "Protected dipterocarp rainforest along the Lama-Chakaria belt",
+      "description": "A lush protected sanctuary spanning ancient garjan trees, woodland trails, and diverse birdlife, primates, and Asian elephant corridors.",
+      "difficulty": "Easy",
+      "bestSeason": "Nov – Mar",
+      "permitRequired": false,
+      "howToReach": "Along the Chattogram–Cox’s Bazar Highway near Chakaria / Lama border.",
+      "highlights": [
+        "Ancient Garjan Trees",
+        "Birdwatching",
+        "Forest Trails"
+      ],
+      "image": "/images/places/67.webp"
+    },
+    {
+      "id": 68,
+      "name": "Nilgiri",
+      "bnName": "নীলগিরি",
+      "category": "Viewpoint",
+      "area": "Bandarban Sadar",
+      "tagline": "Famous 2,200-ft resort ridge where clouds drift past your hands",
+      "description": "Often called the \"Darjeeling of Bangladesh,\" Nilgiri sits atop a dramatic ridge 47 km south of Bandarban town, overlooking the Sangu River and endless misty peaks.",
+      "difficulty": "Easy",
+      "bestSeason": "Year-round",
+      "permitRequired": false,
+      "howToReach": "Bandarban Sadar → 1.5–2 hrs scenic drive by Chander Gari via Chimbuk.",
+      "highlights": [
+        "Touch the Clouds",
+        "Helipad Views",
+        "Resort Cottages"
+      ],
+      "image": "/images/places/68.webp"
+    },
+    {
+      "id": 69,
+      "name": "Nilachal",
+      "bnName": "নীলাচল",
+      "category": "Viewpoint",
+      "area": "Bandarban Sadar",
+      "tagline": "Panoramic hilltop terrace just 5 km from Bandarban town",
+      "description": "Rising ~2,000 feet at Tigerpara, Nilachal delivers sweeping sunset vistas over Bandarban town, golden pagodas, and rolling hills—making it the easiest cloud viewpoint.",
+      "difficulty": "Easy",
+      "bestSeason": "Year-round",
+      "permitRequired": false,
+      "howToReach": "Bandarban Sadar → 15–20 min CNG/auto ride uphill.",
+      "highlights": [
+        "Sunset Panorama",
+        "Minutes from Town",
+        "Scenic Walkways"
+      ],
+      "image": "/images/places/69.webp"
+    },
+    {
+      "id": 70,
+      "name": "Chimbuk Hill",
+      "bnName": "চিম্বুক পাহাড়",
+      "category": "Mountain",
+      "area": "Bandarban Sadar",
+      "tagline": "Historic 2,500-ft peak along the scenic Thanchi Highway",
+      "description": "One of Bangladesh’s oldest iconic hill stations, Chimbuk sits 26 km from town with cool misty winds, roadside tribal markets, and unforgettable ridge panoramas.",
+      "difficulty": "Easy",
+      "bestSeason": "Year-round",
+      "permitRequired": false,
+      "howToReach": "Bandarban Sadar → 1 hr drive along Chimbuk–Thanchi road.",
+      "highlights": [
+        "2,500 ft Elevation",
+        "Tribal Fruit Stalls",
+        "Classic Stop"
+      ],
+      "image": "/images/places/70.webp"
+    },
+    {
+      "id": 71,
+      "name": "Shoilo Propat",
+      "bnName": "শৈল প্রপাত",
+      "category": "Waterfall",
+      "area": "Bandarban Sadar",
+      "tagline": "Roadside crystal cascade & Bawm handicraft market",
+      "description": "Just 8 km from Bandarban town on the Chimbuk road, Shoilo Propat cascades over smooth boulders beside a vibrant hillside Bawm weaving and fruit market.",
+      "difficulty": "Easy",
+      "bestSeason": "Jun – Jan",
+      "permitRequired": false,
+      "howToReach": "Bandarban Sadar → 15–20 min by CNG/Chander Gari toward Chimbuk.",
+      "highlights": [
+        "Easy Waterfall",
+        "Bawm Handicrafts",
+        "Cool Stream"
+      ],
+      "image": "/images/places/71.webp"
+    },
+    {
+      "id": 72,
+      "name": "Meghla Tourist Complex",
+      "bnName": "মেঘলা পর্যটন কমপ্লেক্স",
+      "category": "Tourist Spot",
+      "area": "Bandarban Sadar",
+      "tagline": "Lakeside park with twin hanging bridges & cable car",
+      "description": "A popular family recreation reserve 4 km from Bandarban town featuring twin suspension bridges across a green lake, pedal boats, cable car, and hill trails.",
+      "difficulty": "Easy",
+      "bestSeason": "Year-round",
+      "permitRequired": false,
+      "howToReach": "Bandarban Sadar → 10 min CNG ride on Chattogram road.",
+      "highlights": [
+        "Hanging Bridges",
+        "Cable Car",
+        "Family Park"
+      ],
+      "image": "/images/places/72.webp"
+    },
+    {
+      "id": 73,
+      "name": "Golden Temple",
+      "bnName": "স্বর্ণ মন্দির (বুদ্ধ ধাতু জাদি)",
+      "category": "Temple",
+      "area": "Bandarban Sadar",
+      "tagline": "Ornate hilltop Theravada pagoda gleaming in golden spires",
+      "description": "Officially Buddha Dhatu Jadi at Balaghata, this stunning Arakanese-style golden temple houses Bangladesh’s second-largest Buddha statue and peaceful hilltop gardens.",
+      "difficulty": "Easy",
+      "bestSeason": "Year-round",
+      "permitRequired": false,
+      "howToReach": "Bandarban Sadar → 15 min drive to Balaghata / Pulpara.",
+      "highlights": [
+        "Golden Architecture",
+        "Hilltop Pagoda",
+        "Sacred Relics"
+      ],
+      "image": "/images/places/73.webp"
+    },
+    {
+      "id": 74,
+      "name": "Prantik Lake",
+      "bnName": "প্রান্তিক লেক",
+      "category": "Lake",
+      "area": "Bandarban Sadar",
+      "tagline": "Tranquil forest-rimmed lake ideal for quiet picnics & boating",
+      "description": "Surrounded by 65 acres of lush green hillocks in Holudia, Prantik Lake offers calm mirror-like waters, shaded walking paths, and relaxing boat rides.",
+      "difficulty": "Easy",
+      "bestSeason": "Oct – Apr",
+      "permitRequired": false,
+      "howToReach": "Bandarban Sadar → 30 min drive toward Keranihat / Holudia.",
+      "highlights": [
+        "Quiet Lake",
+        "Forest Trails",
+        "Row Boating"
+      ],
+      "image": "/images/places/74.webp"
+    },
+    {
+      "id": 75,
+      "name": "Milonchhari",
+      "bnName": "মিলনছড়ি",
+      "category": "Viewpoint",
+      "area": "Bandarban Sadar",
+      "tagline": "Scenic Sangu River bend & hillside overlook near Shoilo Propat",
+      "description": "A peaceful roadside perch just 3 km from town offering sweeping views of the winding Sangu River below and mist drifting across emerald hilltops.",
+      "difficulty": "Easy",
+      "bestSeason": "Year-round",
+      "permitRequired": false,
+      "howToReach": "10 min drive from Bandarban Sadar on the Chimbuk road.",
+      "highlights": [
+        "Sangu Bend View",
+        "Quick Stop",
+        "Morning Mist"
+      ],
+      "image": "/images/places/75.webp"
+    },
+    {
+      "id": 76,
+      "name": "Nil Diganta",
+      "bnName": "নীল দিগন্ত",
+      "category": "Viewpoint",
+      "area": "Bandarban Sadar",
+      "tagline": "Cloud-horizon lookout perched along the Chimbuk-Nilgiri route",
+      "description": "Meaning \"Blue Horizon,\" Nil Diganta commands sweeping views across layers of blue-green hills and low-hanging valley mist on the approach to Nilgiri.",
+      "difficulty": "Easy",
+      "bestSeason": "Oct – Mar",
+      "permitRequired": false,
+      "howToReach": "Along the Chimbuk–Nilgiri road (~35–40 km from Bandarban Sadar).",
+      "highlights": [
+        "Blue Hill Layers",
+        "Photography Spot",
+        "Cool Breeze"
+      ],
+      "image": "/images/places/76.webp"
+    },
+    {
+      "id": 77,
+      "name": "Raj Vihar",
+      "bnName": "রাজ বিহার",
+      "category": "Temple",
+      "area": "Bandarban Sadar",
+      "tagline": "Historic royal Buddhist monastery in the heart of Bandarban",
+      "description": "A revered spiritual landmark connected with the Bohmong royal heritage, featuring intricate Burmese-Marma woodcraft, serene prayer halls, and cultural festivals.",
+      "difficulty": "Easy",
+      "bestSeason": "Year-round",
+      "permitRequired": false,
+      "howToReach": "Central Bandarban Sadar town (walking distance / 5 min rickshaw).",
+      "highlights": [
+        "Royal Heritage",
+        "Marma Architecture",
+        "Peaceful Courtyard"
+      ],
+      "image": "/images/places/77.webp"
+    },
+    {
+      "id": 78,
+      "name": "Ujanipara Vihar",
+      "bnName": "উজানীপাড়া বিহার",
+      "category": "Temple",
+      "area": "Bandarban Sadar",
+      "tagline": "Centuries-old riverside Buddhist temple & cultural hub",
+      "description": "Situated in historic Ujanipara along the Sangu bank, this tranquil vihar comes alive during Sangrai and Kathin Chibor Dan with vibrant Marma traditions.",
+      "difficulty": "Easy",
+      "bestSeason": "Year-round",
+      "permitRequired": false,
+      "howToReach": "5 min ride from Bandarban Sadar market to Ujanipara.",
+      "highlights": [
+        "Sangrai Festival",
+        "Riverside Vihar",
+        "Ancient Relics"
+      ],
+      "image": "/images/places/78.webp"
+    },
+    {
+      "id": 79,
+      "name": "Quantum Foundation",
+      "bnName": "কোয়ান্টাম ফাউন্ডেশন (কোয়ান্টামম)",
+      "category": "Tourist Spot",
+      "area": "Lama",
+      "tagline": "Serene meditation & eco-educational valley retreat in Soroi",
+      "description": "Located amidst peaceful green hills of Sarai Union in Lama, Quantamom combines lush terraced landscapes, eco-friendly cottages, and tranquil meditation spots.",
+      "difficulty": "Easy",
+      "bestSeason": "Oct – Mar",
+      "permitRequired": false,
+      "howToReach": "Bandarban / Keranihat → Sarai Union, Lama (1.5 hrs drive).",
+      "highlights": [
+        "Eco Retreat",
+        "Lush Gardens",
+        "Peaceful Hills"
+      ],
+      "image": "/images/places/79.webp"
+    },
+    {
+      "id": 80,
+      "name": "Saka Haphong",
+      "bnName": "সাকা হাফং",
+      "category": "Mountain",
+      "area": "Thanchi",
+      "tagline": "Highest peak in Bangladesh (~1,063 m / 3,488 ft)",
+      "description": "Widely recognized by modern GPS surveys as the highest summit in Bangladesh, Saka Haphong rises near the Myanmar frontier above Nephu Para—a bucket-list triumph for serious mountaineers.",
+      "difficulty": "Extreme",
+      "bestSeason": "Nov – Feb",
+      "permitRequired": true,
+      "howToReach": "Thanchi → Remakri → Nephu Para → Steep summit push with guide & BGB permit.",
+      "highlights": [
+        "Highest Peak (1,063m)",
+        "Nephu Para",
+        "Frontier Summit"
+      ],
+      "image": "/images/places/80.webp",
+      "isNewAddition": true
+    },
+    {
+      "id": 81,
+      "name": "Zow Tlang",
+      "bnName": "জো ত্লাং",
+      "category": "Mountain",
+      "area": "Thanchi",
+      "tagline": "Second-highest peak (~1,000+ m) & toughest technical climb",
+      "description": "Celebrated in the trekking community as Bangladesh’s 2nd highest and most technical peak, Zow Tlang features razor-sharp ridges, moss forests, and dramatic drops.",
+      "difficulty": "Extreme",
+      "bestSeason": "Nov – Feb",
+      "permitRequired": true,
+      "howToReach": "Thanchi → Remakri / Dolian Para → Multi-day expedition climb.",
+      "highlights": [
+        "2nd Highest Peak",
+        "Technical Ridges",
+        "Moss Forest"
+      ],
+      "image": "/images/places/81.webp",
+      "isNewAddition": true
+    },
+    {
+      "id": 82,
+      "name": "Dumlong",
+      "bnName": "দুমলং",
+      "category": "Mountain",
+      "area": "Thanchi",
+      "tagline": "Third-highest mountain (~997 m) along the eastern border belt",
+      "description": "Rising to 997 meters on the remote frontier trail network accessed via Ruma/Thanchi–Belaichhari routes, Dumlong offers untouched high-altitude wilderness and sweeping mountain panoramas.",
+      "difficulty": "Extreme",
+      "bestSeason": "Nov – Feb",
+      "permitRequired": true,
+      "howToReach": "Ruma / Thanchi → Remote frontier trekking route via Dhupanichora / Raikkhong corridor.",
+      "highlights": [
+        "3rd Highest Peak",
+        "997m Elevation",
+        "Wild Frontier"
+      ],
+      "image": "/images/places/82.webp",
+      "isNewAddition": true
+    },
+    {
+      "id": 83,
+      "name": "Thingdawte Tlang",
+      "bnName": "থিংদাওতে ত্লাং",
+      "category": "Mountain",
+      "area": "Thanchi",
+      "tagline": "High-altitude frontier peak (~950+ m) near Ruma-Thanchi divide",
+      "description": "A formidable uncrowded summit popular with expedition trekkers linking Keokradong, Baklai, and deep Thanchi border peaks.",
+      "difficulty": "Extreme",
+      "bestSeason": "Nov – Feb",
+      "permitRequired": true,
+      "howToReach": "Guided multi-day ridge trek from Thanchi / Baklai Para corridor.",
+      "highlights": [
+        "950m+ Peak",
+        "Border Horizon",
+        "Expedition Route"
+      ],
+      "image": "/images/places/83.webp",
+      "isNewAddition": true
+    },
+    {
+      "id": 84,
+      "name": "Padma Jhiri",
+      "bnName": "পদ্ম ঝিরি",
+      "category": "Stream",
+      "area": "Thanchi",
+      "tagline": "Legendary aquatic canyon stream leading toward Amiakhum",
+      "description": "A dramatic boulder-choked hill stream trail where trekkers wade through cool emerald water flanked by towering canyon walls between Thanchi and Thuisapara.",
+      "difficulty": "Extreme",
+      "bestSeason": "Oct – Mar",
+      "permitRequired": true,
+      "howToReach": "Thanchi Bazar → Short boat to Padmamukh → 5–6 hrs trek up Padma Jhiri.",
+      "highlights": [
+        "Canyon Stream",
+        "Padmamukh",
+        "Amiakhum Trail"
+      ],
+      "image": "/images/places/84.webp",
+      "isNewAddition": true
+    },
+    {
+      "id": 85,
+      "name": "Remakri Falls",
+      "bnName": "রেমাক্রি ঝর্ণা",
+      "category": "Waterfall",
+      "area": "Thanchi",
+      "tagline": "Stepped turquoise cascade right at the entrance of Remakri",
+      "description": "Broad, sunlit terraced limestone falls spilling directly into the Sangu River at Remakri Bazar—famous for refreshing swims and iconic wooden-boat arrivals.",
+      "difficulty": "Moderate",
+      "bestSeason": "Oct – Mar",
+      "permitRequired": true,
+      "howToReach": "Right beside Remakri boat landing (3 hrs upstream from Thanchi).",
+      "highlights": [
+        "Stepped Cascades",
+        "Swimming Pools",
+        "Remakri Bazar"
+      ],
+      "image": "/images/places/85.webp",
+      "isNewAddition": true
+    },
+    {
+      "id": 86,
+      "name": "Komlok Waterfall",
+      "bnName": "কমলক ঝর্ণা",
+      "category": "Waterfall",
+      "area": "Thanchi",
+      "tagline": "Dramatic cliffside waterfall tucked near the Thanchi–Ruma trail",
+      "description": "A roaring multi-stage jungle cascade hidden amidst dense bamboo groves, prized for its cool emerald pool and peaceful mountain backdrop.",
+      "difficulty": "Challenging",
+      "bestSeason": "Aug – Dec",
+      "permitRequired": true,
+      "howToReach": "Guided hike from Thanchi Bazar / nearby tribal paras.",
+      "highlights": [
+        "Multi-Stage Drop",
+        "Bamboo Groves",
+        "Clear Basin"
+      ],
+      "image": "/images/places/86.webp",
+      "isNewAddition": true
+    },
+    {
+      "id": 87,
+      "name": "Raja Pathor",
+      "bnName": "রাজা পাথর",
+      "category": "River",
+      "area": "Thanchi",
+      "tagline": "Towering \"King Stone\" river monolith revered by locals",
+      "description": "The largest and most revered stone boulder cluster along the Boro Pathor stretch of the Sangu River—steeped in Marma folklore and surrounded by foaming rapids.",
+      "difficulty": "Moderate",
+      "bestSeason": "Sep – Mar",
+      "permitRequired": true,
+      "howToReach": "Wooden engine boat upstream from Tindu along the Sangu River.",
+      "highlights": [
+        "Sacred Monolith",
+        "Local Folklore",
+        "Sangu Rapids"
+      ],
+      "image": "/images/places/87.webp",
+      "isNewAddition": true
+    },
+    {
+      "id": 88,
+      "name": "Darjeeling Para",
+      "bnName": "দার্জিলিং পাড়া",
+      "category": "Village",
+      "area": "Ruma",
+      "tagline": "Spotless, flower-lined Bawm ridge village below Keokradong",
+      "description": "Often praised as the cleanest hill village in Bangladesh, Darjeeling Para sits perched on a misty ridge just 45 minutes below Keokradong summit.",
+      "difficulty": "Challenging",
+      "bestSeason": "Oct – Mar",
+      "permitRequired": true,
+      "howToReach": "2.5 hrs trek from Boga Lake along the Keokradong trail.",
+      "highlights": [
+        "Cleanest Village",
+        "Wooden Cottages",
+        "Summit Rest Stop"
+      ],
+      "image": "/images/places/88.webp",
+      "isNewAddition": true
+    },
+    {
+      "id": 89,
+      "name": "Passing Para",
+      "bnName": "পাসিং পাড়া",
+      "category": "Village",
+      "area": "Ruma",
+      "tagline": "Highest-altitude inhabited village in Bangladesh (~3,065 ft)",
+      "description": "Perched above the clouds at over 3,000 feet near Keokradong on the way to Jadipai Waterfall, Passing Para lets travelers walk literally inside drifting mist.",
+      "difficulty": "Challenging",
+      "bestSeason": "Oct – Mar",
+      "permitRequired": true,
+      "howToReach": "30 min trek past Keokradong summit along the Jadipai ridge.",
+      "highlights": [
+        "Highest Village",
+        "Walk in Clouds",
+        "Jadipai Gateway"
+      ],
+      "image": "/images/places/89.webp",
+      "isNewAddition": true
+    },
+    {
+      "id": 90,
+      "name": "Rong Reng Waterfall",
+      "bnName": "রং রেং ঝর্ণা",
+      "category": "Waterfall",
+      "area": "Ruma",
+      "tagline": "Pristine multi-tiered wilderness cascade deep in Ruma",
+      "description": "Known locally as Re Song Song, this untouched jungle waterfall plunges across dark stepped rocks in Ruma’s remote valleys far from tourist trails.",
+      "difficulty": "Extreme",
+      "bestSeason": "Aug – Dec",
+      "permitRequired": true,
+      "howToReach": "Guided full-day trek from Ruma interior tribal settlements.",
+      "highlights": [
+        "Wild Cascade",
+        "Multi-Tiered",
+        "Deep Forest"
+      ],
+      "image": "/images/places/90.webp",
+      "isNewAddition": true
+    },
+    {
+      "id": 91,
+      "name": "Zingiram Waterfall",
+      "bnName": "জিঙ্গিরাম ঝর্ণা",
+      "category": "Waterfall",
+      "area": "Ruma",
+      "tagline": "Thunderous monsoon waterfall tucked below Ruma’s high peaks",
+      "description": "A powerful forest cascade hidden along steep highland ravines near the Boga–Sungsungpara trekking circuit, dazzling in late monsoon.",
+      "difficulty": "Extreme",
+      "bestSeason": "Aug – Nov",
+      "permitRequired": true,
+      "howToReach": "Remote trek from Boga Lake / Keokradong region with local guide.",
+      "highlights": [
+        "Monsoon Power",
+        "Steep Gorge",
+        "Trekkers Choice"
+      ],
+      "image": "/images/places/91.webp",
+      "isNewAddition": true
+    },
+    {
+      "id": 92,
+      "name": "Matamuhuri River",
+      "bnName": "মাতামুহুরী নদী",
+      "category": "River",
+      "area": "Alikadam",
+      "tagline": "Crystal emerald river winding through Alikadam and Lama",
+      "description": "Originating in the Alikadam-Thanchi border hills, the Matamuhuri winds past sandy banks, limestone cliffs, and tranquil tribal villages down into Chakaria.",
+      "difficulty": "Easy",
+      "bestSeason": "Oct – Apr",
+      "permitRequired": false,
+      "howToReach": "Flows right past Alikadam Bazar & Lama Bazar bridges.",
+      "highlights": [
+        "Boat Cruising",
+        "Sunset Reflections",
+        "River Lifeblood"
+      ],
+      "image": "/images/places/92.webp",
+      "isNewAddition": true
+    },
+    {
+      "id": 93,
+      "name": "Wang Pa Waterfall",
+      "bnName": "ওয়াং পা ঝর্ণা",
+      "category": "Waterfall",
+      "area": "Alikadam",
+      "tagline": "Hidden cliff waterfall paired with the Damtua adventure trail",
+      "description": "A serene vertical waterfall tucked just off the Damtua stream network in Alikadam, surrounded by mossy rock walls and cool mist.",
+      "difficulty": "Challenging",
+      "bestSeason": "Aug – Jan",
+      "permitRequired": true,
+      "howToReach": "Alikadam → 17 km on Thanchi Road → Guided hike alongside Damtua route.",
+      "highlights": [
+        "Vertical Drop",
+        "Combine with Damtua",
+        "Moss Cliffs"
+      ],
+      "image": "/images/places/93.webp",
+      "isNewAddition": true
+    },
+    {
+      "id": 94,
+      "name": "Poamuhuri",
+      "bnName": "পোয়ামুহুরী",
+      "category": "Village",
+      "area": "Alikadam",
+      "tagline": "Remote upper-Matamuhuri frontier settlement & trekking hub",
+      "description": "A scenic, deeply isolated settlement along the upper Matamuhuri River where boats glide past dense jungle cliffs toward untouched border trails.",
+      "difficulty": "Extreme",
+      "bestSeason": "Nov – Mar",
+      "permitRequired": true,
+      "howToReach": "Alikadam → Long engine boat upstream on Matamuhuri River (4–5 hrs).",
+      "highlights": [
+        "Upper Matamuhuri",
+        "Remote Culture",
+        "Jungle Frontier"
+      ],
+      "image": "/images/places/94.webp",
+      "isNewAddition": true
+    },
+    {
+      "id": 95,
+      "name": "Ram Jadi",
+      "bnName": "রাম জাদি",
+      "category": "Temple",
+      "area": "Rowangchhari",
+      "tagline": "Monumental hilltop golden Buddhist pagoda along Rowangchhari road",
+      "description": "Situated in Huda Babur Ghona along the Bandarban–Rowangchhari route, Ram Jadi features a gleaming towering golden stupa and serene Southeast Asian-style shrines.",
+      "difficulty": "Easy",
+      "bestSeason": "Year-round",
+      "permitRequired": false,
+      "howToReach": "Bandarban Sadar → 25 min drive along Rowangchhari road.",
+      "highlights": [
+        "Golden Stupa",
+        "Hilltop Views",
+        "Sacred Architecture"
+      ],
+      "image": "/images/places/95.webp",
+      "isNewAddition": true
+    },
+    {
+      "id": 96,
+      "name": "Shilbandha Waterfall",
+      "bnName": "শিলবান্ধা ঝর্ণা",
+      "category": "Waterfall",
+      "area": "Rowangchhari",
+      "tagline": "Twin-stream cascade & rocky village gateway to Debotakhum",
+      "description": "Nested beside Shilbandha Para in Kachaptali Union, this scenic waterfall greets travelers before they enter the towering walls of Debotakhum.",
+      "difficulty": "Moderate",
+      "bestSeason": "Jul – Jan",
+      "permitRequired": true,
+      "howToReach": "Rowangchhari → Kachaptali → 40 min trek along the Debotakhum approach.",
+      "highlights": [
+        "Debotakhum Route",
+        "Shilbandha Para",
+        "Refreshing Pool"
+      ],
+      "image": "/images/places/96.webp",
+      "isNewAddition": true
+    },
+    {
+      "id": 97,
+      "name": "Tarang Jhiri",
+      "bnName": "তারাং ঝিরি",
+      "category": "Stream",
+      "area": "Rowangchhari",
+      "tagline": "Wild stone-walled stream corridor in Rowangchhari hills",
+      "description": "An exhilarating stream-walking trail carved through mossy sandstone gorges, linking remote Rowangchhari villages with hidden jungle cascades.",
+      "difficulty": "Challenging",
+      "bestSeason": "Sep – Feb",
+      "permitRequired": true,
+      "howToReach": "Rowangchhari Bazar → Guided trek via local para stream trails.",
+      "highlights": [
+        "Sandstone Gorge",
+        "Stream Wading",
+        "Jungle Canopy"
+      ],
+      "image": "/images/places/97.webp",
+      "isNewAddition": true
+    },
+    {
+      "id": 98,
+      "name": "Kachaptali",
+      "bnName": "কচ্ছপতলী",
+      "category": "Village",
+      "area": "Rowangchhari",
+      "tagline": "Charming riverfront indigenous village launching Debotakhum trips",
+      "description": "Set beside clear hill streams in Rowangchhari, Kachaptali is the vibrant basecamp where guides, bamboo lunches, and life jackets await Debotakhum explorers.",
+      "difficulty": "Easy",
+      "bestSeason": "Oct – Apr",
+      "permitRequired": true,
+      "howToReach": "Bandarban Sadar → Rowangchhari → 20 min CNG/bike to Kachaptali.",
+      "highlights": [
+        "Basecamp Village",
+        "Indigenous Cuisine",
+        "Stream Crossing"
+      ],
+      "image": "/images/places/98.webp",
+      "isNewAddition": true
+    },
+    {
+      "id": 99,
+      "name": "Baishari Valley",
+      "bnName": "বাইশারী ভ্যালি",
+      "category": "Viewpoint",
+      "area": "Naikhongchhari",
+      "tagline": "Lush, offbeat emerald valley tucked in Naikhongchhari",
+      "description": "Framed by gentle green hillocks, rubber gardens, and serene rural hamlets, Baishari Valley offers pure tranquility miles away from commercial tourism.",
+      "difficulty": "Easy",
+      "bestSeason": "Oct – Mar",
+      "permitRequired": false,
+      "howToReach": "Ramu / Eidgaon → Baishari road in Naikhongchhari (1 hr).",
+      "highlights": [
+        "Rubber Estates",
+        "Rural Serenity",
+        "Offbeat Drive"
+      ],
+      "image": "/images/places/99.webp",
+      "isNewAddition": true
+    },
+    {
+      "id": 100,
+      "name": "Upabon Lake",
+      "bnName": "উপবন লেক",
+      "category": "Lake",
+      "area": "Naikhongchhari",
+      "tagline": "Picturesque hill lake park with swaying hanging bridge",
+      "description": "A popular scenic recreational lake in Naikhongchhari surrounded by pine-and-acacia hills, featuring a picturesque suspension bridge and lakeside gazebos.",
+      "difficulty": "Easy",
+      "bestSeason": "Oct – Apr",
+      "permitRequired": false,
+      "howToReach": "Naikhongchhari Upazila HQ → 10 min local transport.",
+      "highlights": [
+        "Suspension Bridge",
+        "Picnic Gazebos",
+        "Hill Reflections"
+      ],
+      "image": "/images/places/100.webp",
+      "isNewAddition": true
+    },
+    {
+      "id": 101,
+      "name": "Dochari Border Hills",
+      "bnName": "দোছড়ি সীমান্ত পাহাড়",
+      "category": "Mountain",
+      "area": "Naikhongchhari",
+      "tagline": "Quiet emerald frontier hills at Bangladesh’s southeastern edge",
+      "description": "Rolling green hills and forested ridges along the Dochari union of Naikhongchhari, offering peaceful dawn mist and pristine borderland landscapes.",
+      "difficulty": "Moderate",
+      "bestSeason": "Nov – Feb",
+      "permitRequired": true,
+      "howToReach": "Naikhongchhari HQ → Dochari union road (check local BGB advisory).",
+      "highlights": [
+        "Frontier Horizon",
+        "Dawn Mist",
+        "Untouched Hills"
+      ],
+      "image": "/images/places/101.webp",
+      "isNewAddition": true
+    },
+    {
+      "id": 102,
+      "name": "Faitong Waterfall",
+      "bnName": "ফাইতং ঝর্ণা",
+      "category": "Waterfall",
+      "area": "Lama",
+      "tagline": "Hidden woodland cascade nestled in Lama’s Faitong hills",
+      "description": "A refreshing monsoon-fed waterfall tucked inside Lama’s Faitong union, flanked by bamboo groves, mossy rocks, and crystal hillside streams.",
+      "difficulty": "Moderate",
+      "bestSeason": "Jul – Dec",
+      "permitRequired": false,
+      "howToReach": "Chakaria → Faitong (Lama) → Short forest walk with local guide.",
+      "highlights": [
+        "Easy-Moderate Trek",
+        "Bamboo Woods",
+        "Cool Stream"
+      ],
+      "image": "/images/places/102.webp",
+      "isNewAddition": true
+    },
+    {
+      "id": 103,
+      "name": "Matamuhuri Valley",
+      "bnName": "মাতামুহুরী ভ্যালি",
+      "category": "Viewpoint",
+      "area": "Lama",
+      "tagline": "Sweeping river-bend vistas viewed from Lama’s high ridges",
+      "description": "Looking down from Mirinja and surrounding Lama ridges, the winding silver ribbon of the Matamuhuri cuts dramatically across velvet green hills.",
+      "difficulty": "Easy",
+      "bestSeason": "Oct – Mar",
+      "permitRequired": false,
+      "howToReach": "Visible from Mirinja ridge & Lama–Alikadam scenic highway.",
+      "highlights": [
+        "Silver River Bend",
+        "Green Canopy",
+        "Golden Hour"
+      ],
+      "image": "/images/places/103.webp",
+      "isNewAddition": true
+    },
+    {
+      "id": 104,
+      "name": "Bohmong Rajbari",
+      "bnName": "বোমাং রাজবাড়ি",
+      "category": "Tourist Spot",
+      "area": "Bandarban Sadar",
+      "tagline": "Historic royal palace & cultural seat of the Bohmong Circle",
+      "description": "Located right in Bandarban Sadar town, the Bohmong Rajbari preserves the royal heritage of the Marma chiefs and hosts the colorful annual Raj Punyah festival.",
+      "difficulty": "Easy",
+      "bestSeason": "Year-round",
+      "permitRequired": false,
+      "howToReach": "Central Bandarban Sadar (Madhyampara, 5 min from bus stand).",
+      "highlights": [
+        "Royal Heritage",
+        "Raj Punyah",
+        "Town Landmark"
+      ],
+      "image": "/images/places/104.webp",
+      "isNewAddition": true
+    },
+    {
+      "id": 105,
+      "name": "Tiger Hill",
+      "bnName": "টাইগার হিল",
+      "category": "Viewpoint",
+      "area": "Bandarban Sadar",
+      "tagline": "Cloud-draped sunrise ridge adjacent to Nilachal",
+      "description": "A peaceful hilltop vantage point along the Tigerpara–Nilachal ridge, beloved by early risers for uninterrupted golden sunrises and drifting low clouds.",
+      "difficulty": "Easy",
+      "bestSeason": "Oct – Mar",
+      "permitRequired": false,
+      "howToReach": "Bandarban Sadar → Tigerpara road (15 min by CNG/auto).",
+      "highlights": [
+        "Sunrise Ridge",
+        "Low Clouds",
+        "Near Town"
+      ],
+      "image": "/images/places/105.webp",
+      "isNewAddition": true
+    },
+    {
+      "id": 106,
+      "name": "Sairu Viewpoint",
+      "bnName": "সাইরু ভিউপয়েন্ট",
+      "category": "Viewpoint",
+      "area": "Bandarban Sadar",
+      "tagline": "Luxury ridge overlook floating above Sangu & Chimbuk clouds",
+      "description": "Set along the scenic Y-Junction–Chimbuk corridor at ~1,800 feet, Sairu offers breathtaking sunset views over misty hill ranges and the winding Sangu valley.",
+      "difficulty": "Easy",
+      "bestSeason": "Year-round",
+      "permitRequired": false,
+      "howToReach": "Bandarban Sadar → 18 km on Chimbuk–Thanchi road.",
+      "highlights": [
+        "Infinity Ridge View",
+        "Chimbuk Corridor",
+        "Sunset Decks"
+      ],
+      "image": "/images/places/106.webp",
+      "isNewAddition": true
+    },
+    {
+      "id": 107,
+      "name": "Kalaghata Sangu Ghat",
+      "bnName": "কালাঘাটা সাঙ্গু ঘাট",
+      "category": "River",
+      "area": "Bandarban Sadar",
+      "tagline": "Iconic riverfront ghat & sunset wooden-boat promenade in Sadar",
+      "description": "Where the calm Sangu River curves past Bandarban town, Kalaghata Ghat offers evening river breezes, colorful sampan boats, and views of surrounding hills.",
+      "difficulty": "Easy",
+      "bestSeason": "Oct – Apr",
+      "permitRequired": false,
+      "howToReach": "5–10 min from Bandarban Sadar market toward Kalaghata.",
+      "highlights": [
+        "Sunset Boats",
+        "River Breeze",
+        "Town Promenade"
+      ],
+      "image": "/images/places/107.webp",
+      "isNewAddition": true
+    }
+  ]
+}
