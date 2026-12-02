@@ -14,7 +14,7 @@ export default defineConfig({
         name: 'Mission Unexplored Bandarban',
         short_name: 'Bandarban Tour',
         description:
-          'Complete mobile-first PWA travel guide to 107 explored & unexplored waterfalls, peaks, lakes, caves, and villages across all 7 upazilas of Bandarban, Bangladesh.',
+          'Explore 107 waterfalls, misty cloud peaks, hidden khums, lakes, caves, and indigenous villages across all 7 upazilas of Bandarban, Bangladesh.',
         theme_color: '#0b2e22',
         background_color: '#f3f7f4',
         display: 'standalone',
